@@ -67,7 +67,20 @@
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#servicesCarousel" data-bs-slide="prev" aria-label="Previous service"><span aria-hidden="true">‹</span></button>
         <button class="carousel-control-next" type="button" data-bs-target="#servicesCarousel" data-bs-slide="next" aria-label="Next service"><span aria-hidden="true">›</span></button>
-        <div class="service-dots" aria-label="Service slide indicators"><span>●</span><span>○</span><span>○</span><span>○</span><span>○</span></div>
+        
+<div class="carousel-indicators">
+    <?php foreach ($services as $index => $service): ?>
+        <button
+            type="button"
+            data-bs-target="#servicesCarousel"
+            data-bs-slide-to="<?= $index ?>"
+            class="<?= $index === 0 ? 'active' : '' ?>"
+            <?= $index === 0 ? 'aria-current="true"' : '' ?>
+            aria-label="Slide <?= $index + 1 ?>">
+        </button>
+    <?php endforeach; ?>
+</div>
+
       </div>
     </div>
   </section>

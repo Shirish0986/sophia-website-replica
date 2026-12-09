@@ -1,8 +1,2164 @@
-:root{--pink:#efa29c;--pink-dark:#e78f88;--ink:#393638;--muted:#777274;--line:#e9e3e1;--cream:#fff;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.65}a{color:inherit;text-decoration:none}a:hover{color:var(--pink-dark)}.container{max-width:1180px}.topbar{height:43px;background:var(--pink);color:#fff;font-size:12px}.topbar .container{height:100%}.topbar-links,.topbar-contact{display:flex;align-items:center;gap:12px}.topbar-links a{display:inline-flex;align-items:center;justify-content:center;padding:5px 17px;border-radius:30px;background:#fff;color:#d88f8a;line-height:1.4}.topbar-contact{gap:0}.topbar-contact a{min-width:48px;text-align:center;border-left:1px solid rgba(255,255,255,.5);font-size:17px;color:#fff}.topbar-contact a:last-child{font-size:13px;font-weight:700}.site-header{height:82px;background:#fff;position:relative;z-index:20;box-shadow:0 5px 18px rgba(0,0,0,.035)}.site-header .navbar{height:100%;padding:0}.site-header .container{gap:28px}.navbar-toggler{border:0;padding:5px 8px;box-shadow:none!important}.navbar-toggler-icon{width:22px;height:22px}.brand{font-family:var(--serif);font-size:27px;color:#e9a09a!important;white-space:nowrap;font-weight:500;letter-spacing:.01em}.navbar-nav{gap:24px}.nav-link{font-size:13px;color:#454144!important;padding:10px 0!important}.nav-link:hover{color:var(--pink-dark)!important}.dropdown-menu{border:1px solid #eee;box-shadow:0 12px 25px rgba(0,0,0,.08);border-radius:0;padding:8px;min-width:220px}.dropdown-item{font-size:12px;padding:8px 12px}.btn{border-radius:28px;font-size:12px;font-weight:500;padding:11px 24px;line-height:1.35}.btn-pink{background:var(--pink);border:1px solid var(--pink);color:#fff}.btn-pink:hover{background:var(--pink-dark);border-color:var(--pink-dark);color:#fff}.btn-light-pink{background:#fff;color:#d9908a;border:0;padding:9px 20px}.btn-light-pink:hover{background:#fff3f2;color:#d9908a}.nav-cta{padding:12px 24px;white-space:nowrap}.btn-small{padding:8px 22px;font-size:11px}.btn-tiny{padding:6px 18px;font-size:10px}
-.hero-section{height:470px;position:relative;overflow:hidden;background:#cbd1cf}.hero-photo{position:absolute;inset:0;background-image:url('../images/hero-woman.jpg');background-size:50% 100%;background-repeat:no-repeat;background-position:left center;background-color:#aeb8b6;filter:saturate(.84)}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(55,63,62,.03) 0%,rgba(65,74,73,.15) 38%,rgba(63,72,72,.55) 100%)}.hero-container{height:100%;position:relative;display:flex;align-items:center;justify-content:flex-end}.hero-copy{width:49%;padding:15px 0 15px 30px;color:#fff}.eyebrow{font-size:9px;letter-spacing:.15em;text-transform:uppercase;font-weight:500;color:#8f7c78;margin:0 0 10px}.hero-copy .eyebrow{color:#fff}.hero-copy h1{font-family:var(--serif);font-size:clamp(38px,4.2vw,62px);line-height:1.06;font-weight:600;margin:0 0 17px;text-transform:none}.hero-copy>p:not(.eyebrow){font-size:10px;letter-spacing:.08em;margin-bottom:24px}.hero-copy .btn{font-size:11px}.section-pad{padding:65px 0}.about-section{background:#fff}.about-photo{display:block;width:100%;max-width:310px;height:340px;object-fit:cover;object-position:center 30%}.about-copy h2,.section-heading h2,.naturopathic-section h2,.instagram-heading h2{font-family:var(--serif);font-size:clamp(27px,3vw,37px);font-weight:600;line-height:1.2;margin:0 0 8px}.about-kicker{font-size:9px;letter-spacing:.1em;margin:0 0 14px}.about-copy>p:not(.about-kicker){font-size:12px;line-height:1.65;color:#6c6768;margin-bottom:12px}.affiliations{display:block;width:100%;max-width:390px;height:47px;object-fit:contain;object-position:left center;margin:10px 0 12px}.focus-section{padding-top:42px;padding-bottom:52px;background:#fff}.section-heading{margin-bottom:24px}.section-heading .eyebrow{margin-bottom:4px}.section-heading h2{margin:0}.focus-row{align-items:stretch}.focus-card{height:100%;background:#fff;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.14);border:1px solid #eee}.focus-image{display:block;height:210px;overflow:hidden}.focus-image img{width:100%;height:100%;object-fit:cover;object-position:center}.focus-card-body{padding:12px 10px 14px;min-height:132px}.focus-card h3{font-family:var(--serif);font-size:15px;line-height:1.2;font-weight:500;margin:0 0 7px}.focus-card p{font-size:10px;line-height:1.4;color:#777174;min-height:43px;margin:0 0 9px}.connect-banner{height:210px;display:flex;align-items:center;background:#a9a39b url('../images/cta-banner.jpg') center 48%/cover no-repeat;color:#fff;position:relative}.connect-banner:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(44,36,32,.52),rgba(44,36,32,.08))}.connect-banner .container{position:relative}.connect-copy{max-width:560px}.connect-copy .eyebrow{color:#fff;margin-bottom:5px}.connect-copy h2{font-family:var(--serif);font-size:32px;line-height:1.18;font-weight:600;margin:0 0 15px}.services-section{padding-top:44px;padding-bottom:55px;background:#fff}.services-section .section-heading{margin-bottom:20px}.service-carousel{max-width:780px;margin:0 auto;padding:0 22px 25px}.service-card{background:#fff;border:1px solid #e7e3e2;box-shadow:0 1px 7px rgba(0,0,0,.12);padding:12px 12px 15px;text-align:center;min-height:0}.service-card>img{display:block;width:100%;height:315px;object-fit:cover;object-position:center 45%;margin-bottom:8px}.service-card h3{font-family:var(--serif);font-size:19px;font-style:italic;font-weight:500;margin:0 0 5px}.service-card p{font-size:10px;line-height:1.5;color:#777174;margin:0 auto 10px;max-width:680px}.service-carousel .carousel-control-prev,.service-carousel .carousel-control-next{width:28px;opacity:.65;top:40%;bottom:auto;color:#df9993}.service-carousel .carousel-control-prev span,.service-carousel .carousel-control-next span{font-size:40px;text-shadow:none}.service-dots{position:absolute;bottom:0;left:0;right:0;text-align:center;color:#e49b95;font-size:10px;letter-spacing:5px}.naturopathic-section{padding-top:28px;padding-bottom:35px;background:#fff}.naturopathic-section .container{max-width:960px}.naturopathic-section h2{margin-bottom:17px}.naturopathic-section p:not(.eyebrow){font-size:10px;line-height:1.6;color:#6f696b;margin:0 auto 10px;max-width:930px}.conditions-section{padding-top:20px;padding-bottom:58px;background:#fff}.conditions-section .section-heading{margin-bottom:20px}.conditions-layout{max-width:850px;margin:0 auto}.condition-tabs{background:#f7f6f5;height:100%;padding:0 12px}.condition-tab{border:0;border-bottom:1px solid #e6e1df;background:transparent;text-align:left;padding:10px 9px;color:#5f595a;font-size:10px;line-height:1.35}.condition-tab.active{background:var(--pink);color:#fff}.condition-content{background:#fff;min-height:310px;padding:12px 28px 18px}.condition-content article{position:relative;padding-left:96px}.condition-icon{position:absolute;left:0;top:4px;width:75px;height:75px;object-fit:contain}.condition-content h3{font-family:var(--serif);font-size:19px;font-weight:600;margin:0 0 10px}.condition-content p{font-size:10px;line-height:1.55;color:#716b6d;margin-bottom:8px}.faq-section{padding-top:18px;padding-bottom:48px;background:#fff}.faq-section .section-heading{margin-bottom:22px}.custom-accordion{max-width:790px;margin:0 auto}.custom-accordion .accordion-item{border:1px solid #e7e2e0;border-radius:20px!important;overflow:hidden;margin-bottom:10px;background:#fff}.custom-accordion .accordion-button{background:#fff;color:#5c5658;box-shadow:none;font-family:var(--sans);font-size:13px;padding:15px 20px;border-radius:20px!important}.custom-accordion .accordion-button:after{content:'+';background:none;font-size:21px;color:var(--pink);font-weight:400;width:auto;height:auto}.custom-accordion .accordion-button:not(.collapsed){color:#e29b95}.custom-accordion .accordion-button:not(.collapsed):after{content:'−';background:none;transform:none}.custom-accordion .accordion-body{font-size:11px;line-height:1.55;color:#6c6668;padding:0 20px 18px}.blog-section{padding-top:35px;padding-bottom:42px;background:#fff}.blog-section .section-heading{margin-bottom:12px}.blog-section .section-heading h2{font-size:31px}.blog-card{height:100%;border:1px solid #eee;box-shadow:0 1px 4px rgba(0,0,0,.06);text-align:center;background:#fff}.blog-image{display:block;height:125px;overflow:hidden}.blog-image img{width:100%;height:100%;object-fit:cover}.blog-content{padding:9px 10px 14px}.blog-card h3{font-family:var(--serif);font-size:14px;line-height:1.25;font-weight:600;min-height:36px;margin:0 0 4px}.blog-date{font-size:9px;color:#8a8182;margin:0 0 7px}.instagram-section{padding-top:28px;padding-bottom:30px;background:#fff}.instagram-heading{display:flex;align-items:center;gap:18px;margin-bottom:15px}.instagram-heading h2{font-size:27px;margin:0}.instagram-heading>a{font-size:9px;letter-spacing:.1em;color:#7b7476}.instagram-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.instagram-grid a{height:112px;overflow:hidden}.instagram-grid img{width:100%;height:100%;object-fit:cover}.site-footer{background:#fff;border-top:1px solid #f1eeee;padding:30px 0 12px;color:#655e60}.footer-brand{font-family:var(--serif);font-size:20px;color:#e39b95!important}.footer-intro{font-size:11px;color:#777;margin:10px 0}.site-footer address,.site-footer p{font-size:10px;color:#777;line-height:1.6}.site-footer h3{font-family:var(--serif);font-size:13px;font-weight:600;margin-bottom:9px;color:#4d4749}.footer-list{list-style:none;padding:0;margin:0}.footer-list li{margin-bottom:4px}.footer-list a{font-size:9px;color:#777}.social-links{display:flex;gap:12px;font-size:10px}.footer-bottom{display:flex;justify-content:center;border-top:1px solid #f0eceb;margin-top:18px;padding-top:10px;font-size:8px;color:#999;text-align:center}
-@media(max-width:991.98px){.site-header{height:auto;min-height:72px}.site-header .container{flex-wrap:wrap}.navbar-brand{margin-right:auto}.navbar-collapse{flex-basis:100%;padding:10px 0 16px}.navbar-nav{gap:2px}.nav-cta{display:inline-block;margin-top:6px}.hero-section{height:390px}.hero-copy{width:54%}.about-photo{height:300px}.focus-image{height:145px}.service-card>img{height:280px}}
-@media(max-width:767.98px){.topbar{height:auto;min-height:42px;padding:5px 0}.topbar .container{gap:6px;justify-content:center!important;flex-wrap:wrap}.topbar-links{gap:5px}.topbar-links a{font-size:9px;padding:5px 9px}.topbar-contact a{min-width:30px;font-size:14px}.site-header{min-height:64px}.brand{font-size:20px}.hero-section{height:360px}.hero-photo{background-position:36% center}.hero-shade{background:linear-gradient(90deg,rgba(44,49,48,.08),rgba(44,49,48,.52))}.hero-copy{width:65%;padding-left:0}.hero-copy h1{font-size:37px}.hero-copy>p:not(.eyebrow){font-size:8px}.section-pad{padding:42px 0}.about-photo{height:280px;max-width:300px;margin:0 auto}.about-copy{text-align:center}.about-copy h2{font-size:27px}.affiliations{margin:8px auto}.focus-section{padding-top:30px;padding-bottom:38px}.section-heading h2{font-size:27px}.focus-image{height:125px}.focus-card-body{padding:9px 7px 11px;min-height:135px}.focus-card h3{font-size:13px}.focus-card p{font-size:9px;min-height:52px}.connect-banner{height:175px;background-position:center}.connect-copy h2{font-size:25px}.service-carousel{padding-left:16px;padding-right:16px}.service-card>img{height:220px}.service-card p{font-size:9px}.naturopathic-section{padding-top:30px;padding-bottom:28px}.naturopathic-section h2{font-size:26px}.naturopathic-section p:not(.eyebrow){font-size:9px}.conditions-section{padding-top:20px;padding-bottom:36px}.condition-tabs{padding:0 8px}.condition-tab{font-size:9px;padding:9px 6px}.condition-content{padding:15px 13px;min-height:310px}.condition-content article{padding-left:0}.condition-icon{position:static;width:48px;height:48px;margin-bottom:6px}.condition-content h3{font-size:17px}.condition-content p{font-size:9px}.faq-section{padding-top:10px;padding-bottom:35px}.custom-accordion .accordion-button{font-size:11px;padding:12px 14px}.custom-accordion .accordion-body{font-size:10px}.blog-section{padding-top:28px;padding-bottom:30px}.blog-section .section-heading h2{font-size:27px}.blog-image{height:100px}.blog-card h3{font-size:11px;min-height:42px}.blog-content{padding:8px 5px 10px}.blog-date{font-size:8px}.instagram-heading{flex-wrap:wrap;gap:7px}.instagram-heading h2{font-size:23px}.instagram-grid{gap:5px}.instagram-grid a{height:80px}.site-footer{padding-top:25px}.footer-brand{font-size:17px}}
-@media(max-width:380px){.hero-copy{width:75%}.hero-copy h1{font-size:33px}.focus-image{height:110px}.focus-card-body{min-height:145px}.focus-card h3{font-size:12px}.blog-image{height:84px}.instagram-grid a{height:70px}}
-/* Reference header keeps the compact hamburger visible on desktop and mobile. */
-.site-header .navbar-toggler{display:block!important;flex:0 0 auto}.site-header .navbar-toggler-icon{background-image:linear-gradient(#514b4d,#514b4d),linear-gradient(#514b4d,#514b4d),linear-gradient(#514b4d,#514b4d);background-size:22px 2px,22px 2px,22px 2px;background-position:center 5px,center 11px,center 17px;background-repeat:no-repeat}.site-header .navbar-brand{margin-right:auto}.site-header .navbar-collapse{flex-grow:0}.site-header .navbar-nav{align-items:center}
+:root {
+    --pink: #efa29c;
+    --pink-dark: #e78f88;
+    --ink: #393638;
+    --muted: #777274;
+    --line: #e9e3e1;
+    --cream: #fff;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', Arial, sans-serif
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.65
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+a:hover {
+    color: var(--pink-dark)
+}
+
+.container {
+    max-width: 1180px
+}
+
+.topbar {
+    height: 43px;
+    background: var(--pink);
+    color: #fff;
+    font-size: 12px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1060;
+}
+
+.topbar .container {
+    height: 100%
+}
+
+.topbar-links,
+.topbar-contact {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.topbar-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 17px;
+    border-radius: 30px;
+    background: #fff;
+    color: #d88f8a;
+    line-height: 1.4
+}
+
+.topbar-contact {
+    gap: 0
+}
+
+.topbar-contact a {
+    min-width: 48px;
+    text-align: center;
+    border-left: 1px solid rgba(255, 255, 255, .5);
+    font-size: 17px;
+    color: #fff
+}
+
+.topbar-contact a:last-child {
+    font-size: 13px;
+    font-weight: 700
+}
+
+.site-header {
+    height: 82px;
+    width: 100%;
+    background: #fff;
+
+    position: sticky;
+    top: 43px;
+    z-index: 1050;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .06);
+}
+
+.site-header .navbar {
+    height: 100%;
+    padding: 0
+}
+
+.site-header .container {
+    gap: 28px
+}
+
+.navbar-toggler {
+    border: 0;
+    padding: 5px 8px;
+    box-shadow: none !important
+}
+
+.navbar-toggler-icon {
+    width: 22px;
+    height: 22px
+}
+
+.brand {
+    font-family: var(--serif);
+    font-size: 27px;
+    color: #e9a09a !important;
+    white-space: nowrap;
+    font-weight: 500;
+    letter-spacing: .01em
+}
+
+.navbar-nav {
+    gap: 24px
+}
+
+.nav-link {
+    font-size: 13px;
+    color: #454144 !important;
+    padding: 10px 0 !important
+}
+
+.nav-link:hover {
+    color: var(--pink-dark) !important
+}
+
+.dropdown-menu {
+    border: 1px solid #eee;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .08);
+    border-radius: 0;
+    padding: 8px;
+    min-width: 220px
+}
+
+.dropdown-item {
+    font-size: 12px;
+    padding: 8px 12px
+}
+
+.btn {
+    border-radius: 28px;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 11px 24px;
+    line-height: 1.35
+}
+
+.btn-pink {
+    background: var(--pink);
+    border: 1px solid var(--pink);
+    color: #fff
+}
+
+.btn-pink:hover {
+    background: var(--pink-dark);
+    border-color: var(--pink-dark);
+    color: #fff
+}
+
+.btn-light-pink {
+    background: #fff;
+    color: #d9908a;
+    border: 0;
+    padding: 9px 20px
+}
+
+.btn-light-pink:hover {
+    background: #fff3f2;
+    color: #d9908a
+}
+
+.nav-cta {
+    padding: 12px 24px;
+    white-space: nowrap
+}
+
+.btn-small {
+    padding: 8px 22px;
+    font-size: 11px
+}
+
+.btn-tiny {
+    padding: 6px 18px;
+    font-size: 10px
+}
+
+.hero-section {
+    height: 470px;
+    position: relative;
+    overflow: hidden;
+    background: #cbd1cf
+}
+
+.hero-photo {
+    position: absolute;
+    inset: 0;
+    background-image: url('../images/hero-woman.jpg');
+    background-size: 50% 100%;
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-color: #aeb8b6;
+    filter: saturate(.84)
+}
+
+.hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(55, 63, 62, .03) 0%, rgba(65, 74, 73, .15) 38%, rgba(63, 72, 72, .55) 100%)
+}
+
+.hero-container {
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end
+}
+
+.hero-copy {
+    width: 49%;
+    padding: 15px 0 15px 30px;
+    color: #fff
+}
+
+.eyebrow {
+    font-size: 9px;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #8f7c78;
+    margin: 0 0 10px
+}
+
+.hero-copy .eyebrow {
+    color: #fff
+}
+
+.hero-copy h1 {
+    font-family: var(--serif);
+    font-size: clamp(38px, 4.2vw, 62px);
+    line-height: 1.06;
+    font-weight: 600;
+    margin: 0 0 17px;
+    text-transform: none
+}
+
+.hero-copy>p:not(.eyebrow) {
+    font-size: 10px;
+    letter-spacing: .08em;
+    margin-bottom: 24px
+}
+
+.hero-copy .btn {
+    font-size: 11px
+}
+
+.section-pad {
+    padding: 65px 0
+}
+
+.about-section {
+    background: #fff
+}
+
+.about-photo {
+    display: block;
+    width: 100%;
+    max-width: 310px;
+    height: 340px;
+    object-fit: cover;
+    object-position: center 30%
+}
+
+.about-copy h2,
+.section-heading h2,
+.naturopathic-section h2,
+.instagram-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(27px, 3vw, 37px);
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 8px
+}
+
+.about-kicker {
+    font-size: 9px;
+    letter-spacing: .1em;
+    margin: 0 0 14px
+}
+
+.about-copy>p:not(.about-kicker) {
+    font-size: 12px;
+    line-height: 1.65;
+    color: #6c6768;
+    margin-bottom: 12px
+}
+
+.affiliations {
+    display: block;
+    width: 100%;
+    max-width: 390px;
+    height: 47px;
+    object-fit: contain;
+    object-position: left center;
+    margin: 10px 0 12px
+}
+
+.focus-section {
+    padding-top: 42px;
+    padding-bottom: 52px;
+    background: #fff
+}
+
+.section-heading {
+    margin-bottom: 24px
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 4px
+}
+
+.section-heading h2 {
+    margin: 0
+}
+
+.focus-row {
+    align-items: stretch
+}
+
+.focus-card {
+    height: 100%;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .14);
+    border: 1px solid #eee
+}
+
+.focus-image {
+    display: block;
+    height: 210px;
+    overflow: hidden
+}
+
+.focus-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center
+}
+
+.focus-card-body {
+    padding: 12px 10px 14px;
+    min-height: 132px
+}
+
+.focus-card h3 {
+    font-family: var(--serif);
+    font-size: 15px;
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 0 0 7px
+}
+
+.focus-card p {
+    font-size: 10px;
+    line-height: 1.4;
+    color: #777174;
+    min-height: 43px;
+    margin: 0 0 9px
+}
+
+.connect-banner {
+    height: 210px;
+    display: flex;
+    align-items: center;
+    background: #a9a39b url('../images/cta-banner.jpg') center 48%/cover no-repeat;
+    color: #fff;
+    position: relative
+}
+
+.connect-banner:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(44, 36, 32, .52), rgba(44, 36, 32, .08))
+}
+
+
+
+.connect-banner {
+    width: 100%;
+    min-height: 320px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url('../images/cta-banner.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+
+    background-attachment: fixed;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.connect-banner .container {
+    position: relative;
+    z-index: 1;
+}
+
+.connect-copy {
+    max-width: 650px;
+}
+
+@media (max-width: 767.98px) {
+    .connect-banner {
+        min-height: 280px;
+        background-attachment: scroll;
+        background-position: center center;
+    }
+}
+
+
+
+/* SERVICES SECTION */
+.services-section {
+    padding: 44px 0 55px;
+    background: #fff;
+}
+
+.services-section .section-heading {
+    margin-bottom: 20px;
+}
+
+/* CAROUSEL */
+.service-carousel {
+    width: 75%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 22px 30px;
+    position: relative;
+}
+
+/* SERVICE CARD */
+.service-card {
+    background: #fff;
+    border: 1px solid #e7e3e2;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    padding: 12px 12px 15px;
+    text-align: center;
+    min-height: 0;
+}
+
+/* SERVICE IMAGE */
+.service-card > img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center center;
+    margin-bottom: 12px;
+}
+
+/* SERVICE TITLE */
+.service-card h3 {
+    font-family: var(--serif);
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+/* SERVICE DESCRIPTION */
+.service-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #777174;
+    margin: 0 auto 15px;
+    max-width: 1100px;
+}
+
+/* LEARN MORE BUTTON */
+.service-card .btn {
+    border-radius: 30px;
+}
+
+/* CAROUSEL ARROWS */
+.service-carousel .carousel-control-prev,
+.service-carousel .carousel-control-next {
+    width: 28px;
+    opacity: .65;
+    top: 40%;
+    bottom: auto;
+    color: #df9993;
+}
+
+.service-carousel .carousel-control-prev span,
+.service-carousel .carousel-control-next span {
+    font-size: 40px;
+    text-shadow: none;
+}
+
+/* CAROUSEL DOTS */
+.service-dots {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #e49b95;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+    .service-carousel {
+        width: 90%;
+    }
+
+    .service-card > img {
+        height: 280px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+    .services-section {
+        padding: 35px 0 40px;
+    }
+
+    .service-carousel {
+        width: 100%;
+        padding: 0 20px 30px;
+    }
+
+    .service-card {
+        padding: 9px;
+    }
+
+    .service-card > img {
+        height: 220px;
+    }
+
+    .service-card h3 {
+        font-size: 20px;
+    }
+
+    .service-card p {
+        font-size: 12px;
+    }
+}
+/* Hide Services carousel arrows */
+.service-carousel .carousel-control-prev,
+.service-carousel .carousel-control-next {
+    display: none !important;
+}
+.naturopathic-section {
+    padding-top: 28px;
+    padding-bottom: 35px;
+    background: #fff
+}
+
+.naturopathic-section .container {
+    max-width: 960px
+}
+
+.naturopathic-section h2 {
+    margin-bottom: 17px
+}
+
+.naturopathic-section p:not(.eyebrow) {
+    font-size: 10px;
+    line-height: 1.6;
+    color: #6f696b;
+    margin: 0 auto 10px;
+    max-width: 930px
+}
+
+.conditions-section {
+    padding-top: 20px;
+    padding-bottom: 58px;
+    background: #fff
+}
+
+.conditions-section .section-heading {
+    margin-bottom: 20px
+}
+
+.conditions-layout {
+    max-width: 850px;
+    margin: 0 auto
+}
+
+.condition-tabs {
+    background: #f7f6f5;
+    height: 100%;
+    padding: 0 12px
+}
+
+.condition-tab {
+    border: 0;
+    border-bottom: 1px solid #e6e1df;
+    background: transparent;
+    text-align: left;
+    padding: 10px 9px;
+    color: #5f595a;
+    font-size: 10px;
+    line-height: 1.35
+}
+
+.condition-tab.active {
+    background: var(--pink);
+    color: #fff
+}
+
+.condition-content {
+    background: #fff;
+    min-height: 310px;
+    padding: 12px 28px 18px
+}
+
+.condition-content article {
+    position: relative;
+    padding-left: 96px
+}
+
+.condition-icon {
+    position: absolute;
+    left: 0;
+    top: 4px;
+    width: 75px;
+    height: 75px;
+    object-fit: contain
+}
+
+.condition-content h3 {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0 0 10px
+}
+
+.condition-content p {
+    font-size: 10px;
+    line-height: 1.55;
+    color: #716b6d;
+    margin-bottom: 8px
+}
+
+.faq-section {
+    padding-top: 18px;
+    padding-bottom: 48px;
+    background: #fff
+}
+
+.faq-section .section-heading {
+    margin-bottom: 22px
+}
+
+.custom-accordion {
+    max-width: 790px;
+    margin: 0 auto
+}
+
+.custom-accordion .accordion-item {
+    border: 1px solid #e7e2e0;
+    border-radius: 20px !important;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background: #fff
+}
+
+.custom-accordion .accordion-button {
+    background: #fff;
+    color: #5c5658;
+    box-shadow: none;
+    font-family: var(--sans);
+    font-size: 13px;
+    padding: 15px 20px;
+    border-radius: 20px !important
+}
+
+.custom-accordion .accordion-button:after {
+    content: '+';
+    background: none;
+    font-size: 21px;
+    color: var(--pink);
+    font-weight: 400;
+    width: auto;
+    height: auto
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    color: #e29b95
+}
+
+.custom-accordion .accordion-button:not(.collapsed):after {
+    content: '−';
+    background: none;
+    transform: none
+}
+
+.custom-accordion .accordion-body {
+    font-size: 11px;
+    line-height: 1.55;
+    color: #6c6668;
+    padding: 0 20px 18px
+}
+
+.blog-section {
+    padding-top: 35px;
+    padding-bottom: 42px;
+    background: #fff
+}
+
+.blog-section .section-heading {
+    margin-bottom: 12px
+}
+
+.blog-section .section-heading h2 {
+    font-size: 31px
+}
+
+.blog-card {
+    height: 100%;
+    border: 1px solid #eee;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .06);
+    text-align: center;
+    background: #fff
+}
+
+.blog-image {
+    display: block;
+    height: 125px;
+    overflow: hidden
+}
+
+.blog-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.blog-content {
+    padding: 9px 10px 14px
+}
+
+.blog-card h3 {
+    font-family: var(--serif);
+    font-size: 14px;
+    line-height: 1.25;
+    font-weight: 600;
+    min-height: 36px;
+    margin: 0 0 4px
+}
+
+.blog-date {
+    font-size: 9px;
+    color: #8a8182;
+    margin: 0 0 7px
+}
+
+.instagram-section {
+    padding-top: 28px;
+    padding-bottom: 30px;
+    background: #fff
+}
+
+.instagram-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 15px
+}
+
+.instagram-heading h2 {
+    font-size: 27px;
+    margin: 0
+}
+
+.instagram-heading>a {
+    font-size: 9px;
+    letter-spacing: .1em;
+    color: #7b7476
+}
+
+.instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px
+}
+
+.instagram-grid a {
+    height: 112px;
+    overflow: hidden
+}
+
+.instagram-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.site-footer {
+    background: #fff;
+    border-top: 1px solid #f1eeee;
+    padding: 30px 0 12px;
+    color: #655e60
+}
+
+.footer-brand {
+    font-family: var(--serif);
+    font-size: 20px;
+    color: #e39b95 !important
+}
+
+.footer-intro {
+    font-size: 11px;
+    color: #777;
+    margin: 10px 0
+}
+
+.site-footer address,
+.site-footer p {
+    font-size: 10px;
+    color: #777;
+    line-height: 1.6
+}
+
+.site-footer h3 {
+    font-family: var(--serif);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+    color: #4d4749
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0
+}
+
+.footer-list li {
+    margin-bottom: 4px
+}
+
+.footer-list a {
+    font-size: 9px;
+    color: #777
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    font-size: 10px
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid #f0eceb;
+    margin-top: 18px;
+    padding-top: 10px;
+    font-size: 8px;
+    color: #999;
+    text-align: center
+}
+
+@media(max-width:991.98px) {
+    .site-header {
+        height: auto;
+        min-height: 72px
+    }
+
+    .site-header .container {
+        flex-wrap: wrap
+    }
+
+    .navbar-brand {
+        margin-right: auto
+    }
+
+    .navbar-collapse {
+        flex-basis: 100%;
+        padding: 10px 0 16px
+    }
+
+    .navbar-nav {
+        gap: 2px
+    }
+
+    .nav-cta {
+        display: inline-block;
+        margin-top: 6px
+    }
+
+    .hero-section {
+        height: 390px
+    }
+
+    .hero-copy {
+        width: 54%
+    }
+
+    .about-photo {
+        height: 300px
+    }
+
+    .focus-image {
+        height: 145px
+    }
+
+    .service-card>img {
+        height: 280px
+    }
+}
+
+@media(max-width:767.98px) {
+    .topbar {
+        height: auto;
+        min-height: 42px;
+        padding: 5px 0
+    }
+
+    .topbar .container {
+        gap: 6px;
+        justify-content: center !important;
+        flex-wrap: wrap
+    }
+
+    .topbar-links {
+        gap: 5px
+    }
+
+    .topbar-links a {
+        font-size: 9px;
+        padding: 5px 9px
+    }
+
+    .topbar-contact a {
+        min-width: 30px;
+        font-size: 14px
+    }
+
+    .site-header {
+        min-height: 64px
+    }
+
+    .brand {
+        font-size: 20px
+    }
+
+    .hero-section {
+        height: 360px
+    }
+
+    .hero-photo {
+        background-position: 36% center
+    }
+
+    .hero-shade {
+        background: linear-gradient(90deg, rgba(44, 49, 48, .08), rgba(44, 49, 48, .52))
+    }
+
+    .hero-copy {
+        width: 65%;
+        padding-left: 0
+    }
+
+    .hero-copy h1 {
+        font-size: 37px
+    }
+
+    .hero-copy>p:not(.eyebrow) {
+        font-size: 8px
+    }
+/* =========================================================
+   FINAL OVERRIDES — sticky header, CTA banner and services
+   These rules intentionally come last to override earlier CSS.
+========================================================= */
+
+/* Pink announcement bar scrolls away with the page. */
+.topbar {
+    position: relative !important;
+    top: auto !important;
+    z-index: 1 !important;
+}
+
+/* Only the white main navigation remains sticky. */
+.site-header {
+    position: sticky !important;
+    top: 0 !important;
+    left: 0;
+    width: 100%;
+    z-index: 1100 !important;
+    background: #fff !important;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Full-width CTA background banner. */
+.connect-banner {
+    width: 100%;
+    min-height: clamp(320px, 26.3vw, 500px);
+    display: flex;
+    align-items: center;
+    background-image: url('../images/cta-banner.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+}
+
+.connect-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(40, 30, 25, 0.35),
+        rgba(40, 30, 25, 0.02)
+    );
+}
+
+.connect-banner .container {
+    position: relative;
+    z-index: 1;
+    width: 82%;
+    max-width: 1550px;
+    margin: 0 auto;
+}
+
+.connect-copy {
+    max-width: 700px;
+}
+
+.connect-copy .eyebrow {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.connect-copy h2 {
+    font-size: clamp(32px, 3.4vw, 58px);
+    margin-bottom: 24px;
+    color: #fff;
+}
+
+/* Services section and wide carousel card. */
+.services-section {
+    padding: 44px 0 55px;
+    background: #fff;
+}
+
+.services-section .section-heading {
+    margin-bottom: 20px;
+}
+
+.service-carousel {
+    width: 75%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 22px 30px;
+    position: relative;
+}
+
+.service-card {
+    min-height: 0;
+    padding: 12px 12px 15px;
+    background: #fff;
+    border: 1px solid #e7e3e2;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
+    text-align: center;
+}
+
+.service-card > img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center 45%;
+    margin-bottom: 10px;
+}
+
+.service-card h3 {
+    font-family: var(--serif);
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0 0 8px;
+}
+
+.service-card p {
+    max-width: 1100px;
+    margin: 0 auto 12px;
+    color: #777174;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+/* Keep automatic slide movement and dots, but hide side arrows. */
+.service-carousel .carousel-control-prev,
+.service-carousel .carousel-control-next,
+.services-section .carousel-control-prev,
+.services-section .carousel-control-next {
+    display: none !important;
+}
+
+.service-carousel .carousel-indicators {
+    bottom: -28px;
+    margin-bottom: 0;
+}
+
+.service-carousel .carousel-indicators button {
+    width: 9px;
+    height: 9px;
+    margin: 0 5px;
+    border: 0;
+    border-radius: 50%;
+    background-color: #d8d8d8;
+    opacity: 1;
+}
+
+.service-carousel .carousel-indicators button.active {
+    background-color: var(--pink);
+}
+
+/* Tablet layout. */
+@media (max-width: 991.98px) {
+    .service-carousel {
+        width: 90%;
+    }
+
+    .service-card > img {
+        height: 280px;
+    }
+}
+
+/* Mobile layout. */
+@media (max-width: 767.98px) {
+    .topbar {
+        position: relative !important;
+        top: auto !important;
+    }
+
+    .site-header {
+        position: sticky !important;
+        top: 0 !important;
+        min-height: 64px;
+    }
+
+    .connect-banner {
+        min-height: 280px;
+        background-attachment: scroll;
+        background-position: center center;
+    }
+
+    .connect-banner .container {
+        width: 88%;
+    }
+
+    .connect-copy h2 {
+        font-size: 30px;
+    }
+
+    .connect-copy .eyebrow {
+        font-size: 11px;
+    }
+
+    .service-carousel {
+        width: 100%;
+        padding: 0 16px 30px;
+    }
+
+    .service-card {
+        padding: 9px;
+    }
+
+    .service-card > img {
+        height: 220px;
+    }
+
+    .service-card h3 {
+        font-size: 20px;
+    }
+
+    .service-card p {
+        font-size: 12px;
+    }
+}
+}
+
+/* =====================================
+   GLOBAL CONTENT TYPOGRAPHY
+===================================== */
+
+/* Main section headings */
+main h1,
+main .section-heading h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+/* Section subheadings */
+main h2 {
+    font-size: 38px;
+    line-height: 1.25;
+    font-weight: 500;
+}
+
+/* Smaller headings */
+main h3 {
+    font-size: 26px;
+    line-height: 1.35;
+}
+
+/* All paragraph text */
+main p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* Small section labels */
+main .section-label,
+main .eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Lists */
+main li {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Buttons */
+main button,
+main .btn,
+main a.button {
+    font-size: 15px;
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 768px) {
+    main h1,
+    main .section-heading h1 {
+        font-size: 34px;
+    }
+
+    main h2 {
+        font-size: 29px;
+    }
+
+    main h3 {
+        font-size: 22px;
+    }
+
+    main p,
+    main li {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
+/* =========================================================
+   FINAL READABILITY OVERRIDES — DECEMBER 2026
+   These rules are intentionally at the very end of the file.
+   They override the earlier 8–13px text sizes that made the
+   naturopathic and conditions sections too small.
+========================================================= */
+
+/* Keep normal page copy comfortable to read. */
+body {
+    font-size: 16px;
+}
+
+/* Naturopathic Medicine text block. */
+.naturopathic-section {
+    padding-top: 42px;
+    padding-bottom: 48px;
+}
+
+.naturopathic-section .container {
+    max-width: 1120px;
+}
+
+.naturopathic-section h2 {
+    font-size: clamp(34px, 3.2vw, 48px) !important;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.naturopathic-section p:not(.eyebrow) {
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+    color: #625d5f;
+    max-width: 1080px;
+    margin: 0 auto 16px;
+}
+
+.naturopathic-section .eyebrow {
+    font-size: 13px !important;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* Conditions section heading and layout. */
+.conditions-section {
+    padding-top: 34px;
+    padding-bottom: 64px;
+}
+
+.conditions-section .section-heading {
+    margin-bottom: 28px;
+}
+
+.conditions-section .section-heading h2 {
+    font-size: clamp(34px, 3.2vw, 48px) !important;
+    line-height: 1.2;
+}
+
+.conditions-layout {
+    max-width: 1120px;
+}
+
+/* Condition tabs on the left. */
+.condition-tabs {
+    padding: 8px 12px;
+}
+
+.condition-tab {
+    display: block;
+    width: 100%;
+    padding: 14px 12px;
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+}
+
+/* Condition description on the right. */
+.condition-content {
+    min-height: 340px;
+    padding: 20px 30px 24px;
+}
+
+.condition-content article {
+    padding-left: 112px;
+}
+
+.condition-icon {
+    width: 88px;
+    height: 88px;
+}
+
+.condition-content h3 {
+    font-size: 27px !important;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.condition-content p {
+    font-size: 15px !important;
+    line-height: 1.75 !important;
+    color: #625d5f;
+    margin-bottom: 12px;
+}
+
+/* Other section copy — consistent and readable. */
+.about-copy > p:not(.about-kicker),
+.focus-card p,
+.service-card p,
+.custom-accordion .accordion-body,
+.blog-date,
+.footer-intro,
+.site-footer address,
+.site-footer p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.focus-card h3,
+.blog-card h3 {
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.custom-accordion .accordion-button {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.site-footer h3 {
+    font-size: 19px;
+}
+
+.footer-list a {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-bottom {
+    font-size: 12px;
+}
+
+/* Tablet: keep copy readable without overflowing. */
+@media (max-width: 991.98px) {
+    .naturopathic-section .container {
+        max-width: 92%;
+    }
+
+    .conditions-layout {
+        max-width: 94%;
+    }
+
+    .condition-tab {
+        font-size: 14px !important;
+    }
+
+    .condition-content p {
+        font-size: 14px !important;
+    }
+}
+
+/* Mobile typography and condition layout. */
+@media (max-width: 767.98px) {
+    .naturopathic-section {
+        padding: 34px 0 38px;
+    }
+
+    .naturopathic-section h2,
+    .conditions-section .section-heading h2 {
+        font-size: 32px !important;
+    }
+
+    .naturopathic-section p:not(.eyebrow) {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    .conditions-layout {
+        max-width: 100%;
+    }
+
+    .condition-tabs {
+        margin-bottom: 18px;
+    }
+
+    .condition-tab {
+        font-size: 14px !important;
+        padding: 12px 10px;
+    }
+
+    .condition-content {
+        min-height: 0;
+        padding: 18px 16px;
+    }
+
+    .condition-content article {
+        padding-left: 0;
+    }
+
+    .condition-icon {
+        position: static;
+        display: block;
+        width: 72px;
+        height: 72px;
+        margin-bottom: 14px;
+    }
+
+    .condition-content h3 {
+        font-size: 23px !important;
+    }
+
+    .condition-content p {
+        font-size: 14px !important;
+        line-height: 1.7 !important;
+    }
+
+    .about-copy > p:not(.about-kicker),
+    .focus-card p,
+    .service-card p,
+    .custom-accordion .accordion-body,
+    .site-footer address,
+    .site-footer p {
+        font-size: 14px;
+    }
+
+    .focus-card h3,
+    .blog-card h3 {
+        font-size: 19px;
+    }
+}
+
+
+/* ==========================================================
+   FINAL REFERENCE-MATCH OVERRIDES — SERVICES CAROUSEL
+   Added after all previous rules so these values take priority.
+========================================================== */
+
+/* Keep the carousel close to the narrower reference layout. */
+.services-section {
+    padding-top: 42px !important;
+    padding-bottom: 52px !important;
+}
+
+.service-carousel {
+    width: 92% !important;
+    max-width: 980px !important;
+    margin: 0 auto !important;
+    padding: 0 12px 38px !important;
+    position: relative !important;
+}
+
+/* Clean white card with the same restrained border and shadow. */
+.service-card {
+    width: 100% !important;
+    min-height: 0 !important;
+    padding: 12px 12px 18px !important;
+    background: #fff !important;
+    border: 1px solid #e7e3e2 !important;
+    box-shadow: 0 2px 9px rgba(0, 0, 0, 0.10) !important;
+    text-align: center !important;
+}
+
+/* Wide image; preserve the source image and crop from the centre. */
+.service-card > img {
+    display: block !important;
+    width: 100% !important;
+    height: 350px !important;
+    max-height: none !important;
+    margin: 0 0 10px !important;
+    object-fit: cover !important;
+    object-position: center 45% !important;
+}
+
+/* Match the reference's understated italic service title. */
+.service-card h3 {
+    margin: 0 0 8px !important;
+    font-family: var(--serif) !important;
+    font-size: 25px !important;
+    line-height: 1.3 !important;
+    font-style: italic !important;
+    font-weight: 500 !important;
+    color: #393638 !important;
+}
+
+/* Readable description without making the card feel oversized. */
+.service-card p {
+    max-width: 100% !important;
+    margin: 0 auto 12px !important;
+    font-size: 15px !important;
+    line-height: 1.65 !important;
+    font-style: italic !important;
+    color: #777174 !important;
+}
+
+/* Keep the CTA proportionate to the reference. */
+.service-card .btn,
+.service-card a.btn,
+.service-card .button {
+    font-size: 15px !important;
+    padding: 11px 28px !important;
+    min-height: 0 !important;
+}
+
+/* Remove side arrows completely; the carousel can still auto-advance. */
+.service-carousel .carousel-control-prev,
+.service-carousel .carousel-control-next,
+.services-section .carousel-control-prev,
+.services-section .carousel-control-next {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Reference dots: five larger filled circles, shifted to the right. */
+.service-carousel .carousel-indicators {
+    position: absolute !important;
+    left: 42% !important;
+    right: 16% !important;
+    bottom: 2px !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+}
+
+.service-carousel .carousel-indicators button,
+.service-carousel .carousel-indicators [data-bs-target] {
+    display: block !important;
+    flex: 0 0 12px !important;
+    width: 12px !important;
+    min-width: 12px !important;
+    height: 12px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 50% !important;
+    background: #d5d5d5 !important;
+    background-image: none !important;
+    opacity: 1 !important;
+    text-indent: -9999px !important;
+    cursor: pointer !important;
+}
+
+.service-carousel .carousel-indicators button.active,
+.service-carousel .carousel-indicators [data-bs-target].active {
+    background: var(--pink, #efa29c) !important;
+    opacity: 1 !important;
+}
+
+/* Support the custom dot markup if the page uses .service-dots
+   instead of Bootstrap's .carousel-indicators. */
+.service-dots {
+    position: absolute !important;
+    left: 42% !important;
+    right: 16% !important;
+    bottom: 2px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    width: auto !important;
+    text-align: center !important;
+    font-size: 0 !important;
+    letter-spacing: 0 !important;
+}
+
+.service-dots button,
+.service-dots span,
+.service-dots a {
+    display: inline-block !important;
+    flex: 0 0 12px !important;
+    width: 12px !important;
+    height: 12px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 50% !important;
+    background: #d5d5d5 !important;
+    color: transparent !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+}
+
+.service-dots .active,
+.service-dots button[aria-current="true"],
+.service-dots button.active {
+    background: var(--pink, #efa29c) !important;
+}
+
+/* Tablet. */
+@media (max-width: 991.98px) {
+    .service-carousel {
+        width: 92% !important;
+        max-width: 900px !important;
+    }
+
+    .service-card > img {
+        height: 300px !important;
+    }
+
+    .service-card h3 {
+        font-size: 23px !important;
+    }
+
+    .service-card p {
+        font-size: 14px !important;
+    }
+}
+
+/* Mobile. */
+@media (max-width: 767.98px) {
+    .service-carousel {
+        width: 100% !important;
+        padding: 0 14px 36px !important;
+    }
+
+    .service-card {
+        padding: 9px 9px 16px !important;
+    }
+
+    .service-card > img {
+        height: 220px !important;
+    }
+
+    .service-card h3 {
+        font-size: 20px !important;
+    }
+
+    .service-card p {
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+    }
+
+    .service-carousel .carousel-indicators,
+    .service-dots {
+        left: 30% !important;
+        right: 8% !important;
+        bottom: 0 !important;
+        gap: 9px !important;
+    }
+
+    .service-carousel .carousel-indicators button,
+    .service-carousel .carousel-indicators [data-bs-target],
+    .service-dots button,
+    .service-dots span,
+    .service-dots a {
+        flex-basis: 10px !important;
+        width: 10px !important;
+        min-width: 10px !important;
+        height: 10px !important;
+    }
+}
+
+/* =========================================================
+   RECENT BLOG — REFERENCE DESIGN MATCH
+   Keep this block at the very end of the stylesheet.
+========================================================= */
+.blog-section {
+    padding: 58px 0 60px !important;
+    background: #fff;
+}
+
+.blog-section > .container,
+.blog-section .container {
+    width: 100%;
+    max-width: 1320px !important;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.blog-section .section-heading {
+    margin-bottom: 26px !important;
+}
+
+.blog-section .section-heading .eyebrow {
+    font-size: 13px !important;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.blog-section .section-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(38px, 3.2vw, 48px) !important;
+    line-height: 1.15;
+    font-weight: 500;
+    margin: 0;
+}
+
+.blog-section .blog-card {
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e3e3e3;
+    box-shadow: none;
+    text-align: center;
+}
+
+/* Works whether .blog-image is the image wrapper or the image itself. */
+.blog-section .blog-image {
+    display: block;
+    width: 100%;
+    height: 160px !important;
+    overflow: hidden;
+}
+
+.blog-section .blog-card img,
+.blog-section .blog-image img,
+.blog-section img.blog-image,
+.blog-section .blog-card > img,
+.blog-section .blog-card .blog-content ~ img {
+    display: block;
+    width: 100%;
+    height: 160px !important;
+    max-height: 160px !important;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.blog-section .blog-content {
+    padding: 14px 18px 18px !important;
+}
+
+.blog-section .blog-card h3 {
+    min-height: 0;
+    margin: 0 0 14px;
+    font-family: var(--serif);
+    font-size: clamp(20px, 1.65vw, 25px) !important;
+    line-height: 1.35 !important;
+    font-weight: 600;
+    color: #393638;
+}
+
+.blog-section .blog-date {
+    margin: 0 0 14px;
+    font-size: 15px !important;
+    line-height: 1.5;
+    color: #888184;
+}
+
+.blog-section .blog-card .btn,
+.blog-section .blog-card a.btn,
+.blog-section .blog-card .button {
+    display: inline-block;
+    min-width: 130px;
+    padding: 10px 24px !important;
+    border: 1px solid var(--pink) !important;
+    border-radius: 30px !important;
+    background: var(--pink) !important;
+    color: #fff !important;
+    font-size: 15px !important;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.blog-section .blog-card .btn:hover,
+.blog-section .blog-card a.btn:hover,
+.blog-section .blog-card .button:hover {
+    background: var(--pink-dark) !important;
+    border-color: var(--pink-dark) !important;
+    color: #fff !important;
+}
+
+.blog-section .btn-pink,
+.blog-section .btn-outline-pink,
+.blog-section .btn-light-pink {
+    background: var(--pink) !important;
+    border-color: var(--pink) !important;
+    color: #fff !important;
+}
+
+.blog-section .section-heading .btn,
+.blog-section .section-heading a.btn {
+    padding: 13px 30px !important;
+    font-size: 16px !important;
+    border-radius: 30px !important;
+}
+
+@media (max-width: 991.98px) {
+    .blog-section {
+        padding: 48px 0 !important;
+    }
+
+    .blog-section .blog-image,
+    .blog-section .blog-card img,
+    .blog-section .blog-card img,
+    .blog-section .blog-image img,
+    .blog-section img.blog-image,
+    .blog-section .blog-card > img {
+        height: 150px !important;
+        max-height: 150px !important;
+    }
+
+    .blog-section .blog-card h3 {
+        font-size: 20px !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .blog-section {
+        padding: 38px 0 42px !important;
+    }
+
+    .blog-section .section-heading {
+        margin-bottom: 20px !important;
+    }
+
+    .blog-section .section-heading h2 {
+        font-size: 34px !important;
+    }
+
+    .blog-section .blog-image,
+    .blog-section .blog-image img,
+    .blog-section img.blog-image,
+    .blog-section .blog-card > img {
+        height: 190px !important;
+        max-height: 190px !important;
+    }
+
+    .blog-section .blog-content {
+        padding: 14px 14px 18px !important;
+    }
+
+    .blog-section .blog-card h3 {
+        font-size: 21px !important;
+    }
+}
+
+
+/* ==========================================
+   REFERENCE DESIGN CORRECTIONS
+   BLOG + INSTAGRAM + FOOTER
+========================================== */
+
+/* Wider content like original */
+.blog-section > .container,
+.instagram-section > .container,
+.site-footer > .container {
+    width: 90%;
+    max-width: 1600px;
+}
+
+/* ==========================================
+   RECENT BLOG
+========================================== */
+
+.blog-section {
+    padding: 65px 0 70px;
+}
+
+.blog-section .section-heading {
+    margin-bottom: 30px;
+}
+
+.blog-section .section-heading h2 {
+    font-size: clamp(34px, 3.5vw, 58px);
+    line-height: 1.15;
+}
+
+.blog-image {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.blog-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.blog-card {
+    height: 100%;
+    border: 1px solid #e5e5e5;
+    box-shadow: none;
+}
+
+.blog-content {
+    padding: 22px 20px 25px;
+}
+
+.blog-card h3 {
+    font-size: clamp(19px, 1.6vw, 29px);
+    line-height: 1.35;
+    min-height: 0;
+    margin-bottom: 18px;
+}
+
+.blog-date {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.blog-card .btn {
+    font-size: 15px;
+    padding: 10px 25px;
+}
+
+/* ==========================================
+   INSTAGRAM SECTION
+========================================== */
+
+.instagram-section {
+    padding: 65px 0 55px;
+}
+
+.instagram-heading {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 28px;
+}
+
+.instagram-heading h2 {
+    font-size: clamp(34px, 3.6vw, 60px);
+    line-height: 1.15;
+    margin: 0;
+}
+
+.instagram-heading > a {
+    font-size: 15px;
+    letter-spacing: .05em;
+}
+
+/* Six equal square images */
+.instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.instagram-grid a {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.instagram-grid img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .35s ease;
+}
+
+.instagram-grid a:hover img {
+    transform: scale(1.04);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.site-footer {
+    padding: 48px 0 18px;
+}
+
+.footer-brand {
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+.site-footer h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.site-footer address,
+.site-footer p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.footer-list li {
+    margin-bottom: 10px;
+}
+
+.footer-list a {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 18px;
+    font-size: 13px;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991.98px) {
+
+    .instagram-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .instagram-heading h2 {
+        font-size: 38px;
+    }
+
+    .blog-section,
+    .instagram-section {
+        padding: 45px 0;
+    }
+
+    .footer-brand {
+        font-size: 25px;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767.98px) {
+
+    .blog-section > .container,
+    .instagram-section > .container,
+    .site-footer > .container {
+        width: 92%;
+    }
+
+    .blog-section {
+        padding: 38px 0;
+    }
+
+    .blog-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .blog-card h3 {
+        font-size: 21px;
+    }
+
+    .instagram-section {
+        padding: 40px 0;
+    }
+
+    .instagram-heading {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .instagram-heading h2 {
+        font-size: 32px;
+    }
+
+    .instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .site-footer {
+        padding: 35px 0 15px;
+    }
+
+    .footer-brand {
+        font-size: 23px;
+    }
+}
